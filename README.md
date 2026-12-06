@@ -23,3 +23,4 @@ Here are some ideas to get you started:
 - [AI Safety - output guardrail for MH](https://huggingface.co/mila-ai4h/Mila-Suicide-Prevention-Output-Guardrail)
 - [LeChess♟️](https://github.com/tms-gvd/lechess)
 - [I used to type with that⌨️](https://github.com/tms-gvd/qmk-config)
+- [I post Inspect logs here, from time to time](https://tms-gvd.github.io/inspect-logs/)
